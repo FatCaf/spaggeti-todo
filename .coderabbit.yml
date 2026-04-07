@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "en"
+
+early_access: false
+
+enable_free_tier: true
+
+reviews:
+  profile: "assertive"
+
+  slop_detection:
+    enabled: true
+    label: "slop"
+  
+  request_changes_workflow: true
+  high_level_summary: false
+  poem: false
+
+  auto_review:
+    enabled: true
+    drafts: false
+
+  path_filters:
+    - "!node_modules/**"
+    - "!dist/**"
+    - "!build/**"
+
+  tools:
+    eslint:
+      enabled: true
+
+chat:
+  auto_reply: false
+
+knowledge_base:
+  web_search:
+    enabled: true
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "GUIDELINES.md"
