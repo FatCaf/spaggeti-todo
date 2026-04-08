@@ -26,7 +26,7 @@ reviews:
     - "!build/**"
 
   path_instructions:
-    - path: "documentation/*"
+    - path: "documentation/**"
       instructions: "use pr name to open pr related documentation, and review task using {pr_name}-PRD.md and {pr_name}-TDD.md"
 
   tools:
